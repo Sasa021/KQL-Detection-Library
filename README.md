@@ -162,7 +162,7 @@ PLACEHOLDER. Write this after the lab. Include what was noisy, what never fired,
 
 PLACEHOLDER. Replace this with your own summary before you treat the README as finished.
 
-Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. She holds ISC2 CC and Microsoft SC-200. She is building this lab herself.
+Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. He holds ISC2 CC and Microsoft SC-200. He is building this lab himself.
 
 - LinkedIn: add your LinkedIn profile URL here
 - GitHub: [github.com/Sasa021](https://github.com/Sasa021)
